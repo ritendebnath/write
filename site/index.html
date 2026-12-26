@@ -105,6 +105,17 @@ body.typing #bar{opacity:0;pointer-events:none}
   main{padding:0;max-width:none;min-height:0}
   body{font-size:12pt}
 }
+/* phones: same text sizes as the essays on ritendn.com. boxes you type in stay at 16px so iphones do not zoom in */
+@media screen and (max-width:640px){
+body{font-size:1rem}
+#title{font-size:1.625rem}
+#text h2{font-size:1.225rem}
+#bar,.pop,#toast{font-size:.8125rem}
+#goalPop input{font-size:1rem}
+#facePop button{font-size:calc(var(--size)*1rem)}
+#bubble{font-size:.875rem}
+#bubble input{font-size:1rem}
+}
 </style>
 </head>
 <body>
